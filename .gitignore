@@ -1,0 +1,20 @@
+# Compilados
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Secretos locales
+secrets.json
+*.env
+
+# Publicación
+*.pubxml
+PublishProfiles/
+
+# Logs
+*.log
+logs/
